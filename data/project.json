@@ -4,7 +4,13 @@
     "publish_sha": "",
     "publish_iso_date": ""
   },
-  "users": [],
+  "users": [
+    {
+      "login_name": "l0velybrown",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22580447?v=4",
+      "admin": true
+    }
+  ],
   "project": {
     "github_org": "l0velybrown",
     "is_private": false,
@@ -22,6 +28,27 @@
       "tags": []
     },
     "created_at": "2025-09-27T18:31:11.825Z",
-    "updated_at": "2025-09-27T18:31:11.825Z"
-  }
+    "updated_at": "2025-09-27T18:31:11.825Z",
+    "generate_pages_site": false
+  },
+  "annotations": {},
+  "events": {},
+  "eventOrder": [],
+  "pages": {
+    "1dae9589-5412-4b8a-a6db-40730f068a99": {
+      "content": [],
+      "created_at": "2025-09-27T18:31:11.845Z",
+      "created_by": "l0velybrown",
+      "title": "Destination Freedom",
+      "updated_at": "2025-09-27T18:31:11.845Z",
+      "updated_by": "l0velybrown",
+      "autogenerate": {
+        "enabled": true,
+        "type": "home"
+      }
+    }
+  },
+  "pageOrder": [
+    "1dae9589-5412-4b8a-a6db-40730f068a99"
+  ]
 }
